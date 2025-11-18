@@ -1,0 +1,13 @@
+# Dependencies
+/node_modules
+
+# Build files
+/dist
+/.next/
+
+# Environment variables
+.env
+.env.local
+
+# Log files
+*.log
